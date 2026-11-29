@@ -2,6 +2,12 @@
 
 An end-to-end data engineering pipeline built with Python, Pandas, PyArrow, SQLite, and Matplotlib using the **Medallion Architecture (Bronze → Silver → Gold)** on the [City of Vancouver Open Data — Business Licences](https://opendata.vancouver.ca/explore/dataset/business-licences/) dataset.
 
+## Data Source
+- **Dataset Portal:** [City of Vancouver Open Data — Business Licences](https://opendata.vancouver.ca/explore/assets/business-licences/)
+- **API Console:** [Open Data API v2.1 Console](https://opendata.vancouver.ca/explore/assets/business-licences/api/)
+- **Ingestion Endpoint:** `https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/business-licences/exports/json`
+  *(Uses the `/exports/json` bulk export endpoint instead of `/records` to bypass the 10,000-record API limit and extract the full dataset in a single request.)*
+
 ## Architecture Overview
 
 ```text
