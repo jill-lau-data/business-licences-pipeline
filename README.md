@@ -125,9 +125,9 @@ The Gold Parquet tables are loaded into an in-memory SQLite database to validate
 
 ### Key Highlights
 
-* **Downtown** leads with **12,594 active licences** (16,691 total), nearly 3x the volume of the second-largest neighbourhood, **Fairview** (4,169 active / 5,583 total), followed by **Kitsilano** (3,557 active) and **Mount Pleasant** (3,391 active).
-* **Out of Town** ranks 5th in active licences (3,334 active / 4,547 total), representing businesses headquartered outside Vancouver that hold licences to operate within city limits.
-* **UBC** records only 10 active licences (15 total) because the university campus lies outside City of Vancouver municipal jurisdiction (Electoral Area A).
+- **Downtown** leads with **12,594 active licences (84.9%)** and **2,238 inactive (15.1%)**, nearly 3x the volume of the second-largest neighbourhood, **Fairview** (4,169 active / 648 inactive), followed by **Kitsilano** (3,557 active / 492 inactive) and **Mount Pleasant** (3,391 active / 525 inactive).
+- **Out of Town** ranks 5th in active licences (**3,334 active / 444 inactive**), representing businesses headquartered outside Vancouver that hold licences to operate within city limits.
+- **UBC** records only **10 active (76.9%)** and **3 inactive (23.1%)** licences because the university campus lies outside City of Vancouver municipal jurisdiction (Electoral Area A).
 
 ## How to Run
 
