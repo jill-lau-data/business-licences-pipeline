@@ -1,6 +1,6 @@
 # City of Vancouver Business Licences — Data Engineering Pipeline
 
-An end-to-end data engineering pipeline built with Python, Pandas, PyArrow, SQLite, and Matplotlib using the **Medallion Architecture (Bronze → Silver → Gold)** on the [City of Vancouver Open Data — Business Licences](https://opendata.vancouver.ca/explore/dataset/business-licences/) dataset.
+An end-to-end data engineering pipeline built with Python, Pandas, PyArrow, SQLite, and Matplotlib using the **Medallion Architecture (Bronze → Silver → Gold)** on the City of Vancouver Business Licences dataset.
 
 ## Data Source
 - **Dataset Portal:** [City of Vancouver Open Data — Business Licences](https://opendata.vancouver.ca/explore/assets/business-licences/)
@@ -31,6 +31,7 @@ City of Vancouver Open Data API (/exports/json)
       • Deterministic surrogate keys & PK/FK referential integrity checks
       • SQLite analytical validation & Matplotlib reporting
 ```
+> **Note:** All record counts, DQ metrics, and charts in this README reflect the dataset snapshot extracted on **2026-11-29**.
 
 ## Repository Structure
 
