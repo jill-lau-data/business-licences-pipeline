@@ -123,6 +123,8 @@ The Gold Parquet tables are loaded into an in-memory SQLite database to validate
 
 ![2025 Licences by Local Area](images/2025_licences_by_local_area.png)
 
+> *Note: The chart and highlights focus on Active and Inactive (Cancelled or Expired) licences, excluding Pending applications.*
+
 ### Key Highlights
 
 - **Downtown** leads with **12,594 active licences (84.9%)** and **2,238 inactive (15.1%)**, nearly 3x the volume of the second-largest neighbourhood, **Fairview** (4,169 active / 648 inactive), followed by **Kitsilano** (3,557 active / 492 inactive) and **Mount Pleasant** (3,391 active / 525 inactive).
